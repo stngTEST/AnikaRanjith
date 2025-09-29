@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Google Pay Layout</title>
+    <style>
+        body {
+            background: #f5f7fa;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+        .gpay-container {
+            max-width: 400px;
+            margin: 60px auto;
+            background: #fff;
+            border-radius: 16px;
+            box-shadow: 0 4px 24px rgba(60,64,67,0.08);
+            padding: 32px 28px 28px 28px;
+        }
+        .gpay-logo {
+            display: block;
+            margin: 0 auto 24px auto;
+            width: 120px;
+        }
+        .balance-section {
+            text-align: center;
+            margin-bottom: 32px;
+        }
+        .balance-label {
+            color: #5f6368;
+            font-size: 16px;
+        }
+        .balance-amount {
+            font-size: 32px;
+            color: #1a73e8;
+            font-weight: 700;
+            margin-top: 4px;
+        }
+        .actions {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 32px;
+        }
+        .action-btn {
+            flex: 1;
+            background: #1a73e8;
+            color: #fff;
+            border: none;
+            border-radius: 8px;
+            padding: 12px 0;
+            font-size: 16px;
+            font-weight: 500;
+            margin: 0 6px;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+        .action-btn:hover {
+            background: #1765c1;
+        }
+        .recent-section {
+            margin-top: 16px;
+        }
+        .recent-title {
+            font-size: 18px;
+            color: #202124;
+            margin-bottom: 12px;
+        }
+        .recent-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        .recent-item {
+            display: flex;
+            align-items: center;
+            padding: 12px 0;
+            border-bottom: 1px solid #ececec;
+        }
+        .recent-avatar {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-right: 16px;
+        }
+        .recent-info {
+            flex: 1;
+        }
+        .recent-name {
+            font-size: 16px;
+            color: #222;
+        }
+        .recent-date {
+            font-size: 13px;
+            color: #888;
+        }
+        .recent-amount {
+            font-size: 16px;
+            font-weight: 600;
+            color: #1a73e8;
+        }
+    </style>
+</head>
+<body>
+    <div class="gpay-container">
+        <img class="gpay-logo" src="https://upload.wikimedia.org/wikipedia/commons/5/5b/Google_Pay_Logo.svg" alt="Google Pay Logo">
+        <div class="balance-section">
+            <div class="balance-label">Google Pay Balance</div>
+            <div class="balance-amount">₹5,000.00</div>
+        </div>
+        <div class="actions">
+            <button class="action-btn">Pay</button>
+            <button class="action-btn">Request</button>
+            <button class="action-btn">Top Up</button>
+        </div>
+        <div class="recent-section">
+            <div class="recent-title">Recent Transactions</div>
+            <ul class="recent-list">
+                <li class="recent-item">
+                    <img class="recent-avatar" src="https://randomuser.me/api/portraits/men/32.jpg" alt="User">
+                    <div class="recent-info">
+                        <div class="recent-name">Rahul Sharma</div>
+                        <div class="recent-date">Sep 28, 2025</div>
+                    </div>
+                    <div class="recent-amount">-₹1,200</div>
+                </li>
+                <li class="recent-item">
+                    <img class="recent-avatar" src="https://randomuser.me/api/portraits/women/65.jpg" alt="User">
+                    <div class="recent-info">
+                        <div class="recent-name">Priya Singh</div>
+                        <div class="recent-date">Sep 27, 2025</div>
+                    </div>
+                    <div class="recent-amount">+₹2,000</div>
+                </li>
+                <li class="recent-item">
+                    <img class="recent-avatar" src="https://randomuser.me/api/portraits/men/45.jpg" alt="User">
+                    <div class="recent-info">
+                        <div class="recent-name">Amit Kumar</div>
+                        <div class="recent-date">Sep 25, 2025</div>
+                    </div>
+                    <div class="recent-amount">-₹500</div>
+                </li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>
